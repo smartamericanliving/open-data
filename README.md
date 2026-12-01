@@ -12,7 +12,13 @@ Each folder has the CSV, the JSON and a README with the source page, how the dat
 
 ## Cite
 
-Smart American Living (2026). *Smart American Living open data: home repair assistance tables* [Data set]. https://smartamericanliving.com/
+Smart American Living (2026). *Smart American Living open data: home repair assistance tables for the United States* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24731477
+
+## Other copies
+
+- Zenodo (all versions): https://doi.org/10.5281/zenodo.24731477
+- Kaggle: https://www.kaggle.com/datasets/smartamericanliving/home-repair-help-by-u-s-state-2026
+- Hugging Face: https://huggingface.co/datasets/smartamericanliving/home-repair-help-by-state
 
 ## License
 
