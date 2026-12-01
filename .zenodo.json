@@ -1,0 +1,27 @@
+{
+  "title": "Smart American Living open data: home repair assistance tables for the United States",
+  "upload_type": "dataset",
+  "description": "<p>Open CC BY 4.0 tables behind Smart American Living's guides to home repair help. Every cell links to the official page it was read on; cells no official page states are left blank. The canonical, latest copy of each table lives on its page:</p><ul><li><a href=\"https://smartamericanliving.com/home-services/home-repair-grants-by-state-2026/\">Home repair help by state: housing finance agency, weatherization office, USDA office and a state or local program (50 states and DC)</a></li></ul>",
+  "creators": [
+    {
+      "name": "Smart American Living"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "home repair",
+    "housing assistance",
+    "weatherization",
+    "state housing agencies",
+    "open data",
+    "United States"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://smartamericanliving.com/home-services/home-repair-grants-by-state-2026/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ]
+}
